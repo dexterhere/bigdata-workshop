@@ -8,5 +8,8 @@
 - Data Cleaning 
 - Data Modeling
 - Data Analysis 
-- Data Reporting 
+- Data Reporting
+
+
+
 
